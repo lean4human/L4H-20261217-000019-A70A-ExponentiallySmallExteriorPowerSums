@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000019-A70A-ExponentiallySmallExteriorPowerSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "08466cd1bb9bfb6d530854d2294ce70a5ba05e10f839f54f6e632f6741cced52",
+      "source": {
+        "revision": "4f7fa76b6f8c043097d22f00e21819f1795f03fd",
+        "path": "README.md",
+        "sha256": "8f1edeaa26680422b293c49440ba50cc1850ca010bd5ff6a7f2e6101fae2fe55",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1965), p. 213, opening paragraph, referring to equation (36) on p. 212. Erdős Problems no. 973, problem statement.",
+        "prior_credit": "Paul Erdős asked the exterior question in 1965. Luo, Yang, and Zhu later proved a uniform lower bound for every fixed exponential rate and answered it in the negative. Tan, Wang, Huang, and Chen obtained a quantitative lower bound by estimating polynomial residuals.\n\nPaul Erdős 于 1965 年提出单位圆外的情形。Luo、Yang、Zhu 后来证明，对每个固定的指数率都有一致下界，从而给出否定答案。Tan、Wang、Huang、Chen 通过估计多项式残差给出了定量下界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $C>1$ such that for every integer $n\\ge 2$ one can choose $n$ complex numbers $z_1,\\ldots,z_n$ with $z_1=1$ and $|z_i|\\ge 1$ for every $1\\le i\\le n$, satisfying\n\n$$\\max_{2\\le k\\le n+1}\\left|\\sum_{i=1}^n z_i^k\\right|<C^{-n}.$$",
+          "title": "Erdős’s question on exponentially small exterior power sums",
+          "value": "The formal statement fixes one real constant for all sequence lengths, the normalization of the first complex number and the strict bound for the full block of consecutive powers."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C>1$，使得对每个整数 $n\\ge 2$，都能选取 $n$ 个复数 $z_1,\\ldots,z_n$，满足 $z_1=1$，且对每个 $1\\le i\\le n$ 都有 $|z_i|\\ge 1$，并且\n\n$$\\max_{2\\le k\\le n+1}\\left|\\sum_{i=1}^n z_i^k\\right|<C^{-n}.$$",
+          "title": "Erdős 关于单位圆外幂和能否按指数衰减的问题",
+          "value": "形式化命题明确了实常数须对所有序列长度统一有效、首个复数须等于一、连续幂和的模须全部满足严格上界。"
+        }
+      }
+    }
+  }
 }
